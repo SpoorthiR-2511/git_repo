@@ -1,0 +1,14 @@
+name: Date Time Workflow
+
+on:
+  push:
+
+jobs:
+  show-date:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display Date
+        run: |
+          echo "Current Date:"
+          date
